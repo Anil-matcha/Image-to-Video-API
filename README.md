@@ -8,6 +8,7 @@ Turn an image into a generated video. Compare first-frame, optional last-frame, 
 
 - [AI-Video-API](https://github.com/Anil-matcha/AI-Video-API)
 - [AI-Character-Consistency-API](https://github.com/Anil-matcha/AI-Character-Consistency-API)
+- [AI-Video-Effects-API](https://github.com/Anil-matcha/AI-Video-Effects-API) — 160+ named video effect, VFX and camera-move presets instead of free-form prompts.
 
 ## What this API covers
 
