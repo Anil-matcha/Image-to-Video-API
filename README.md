@@ -9,6 +9,7 @@ Turn an image into a generated video. Compare first-frame, optional last-frame, 
 - [AI-Video-API](https://github.com/Anil-matcha/AI-Video-API)
 - [AI-Character-Consistency-API](https://github.com/Anil-matcha/AI-Character-Consistency-API)
 - [AI-Video-Effects-API](https://github.com/Anil-matcha/AI-Video-Effects-API) — 160+ named video effect, VFX and camera-move presets instead of free-form prompts.
+- [Muse-Video-API](https://github.com/Anil-matcha/Muse-Video-API) — Meta Muse Video 2 examples: text, image and reference to video, plus edit and extend, with native audio ([landing page](https://muapi.ai/muse-video)).
 
 ## What this API covers
 
